@@ -5,7 +5,7 @@ import { connectToDatabase } from "@/lib/db";
 import { Product } from "@/models/product";
 import { ProductTrashActions } from "../product-row-actions";
 
-export const metadata: Metadata = { title: "Product Trash | VD Infotech" };
+export const metadata: Metadata = { title: "Product Trash | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 export default async function ProductTrashPage() {
   const user = await requireUser(); await connectToDatabase();
   const products = await Product.find({ author: user.id, deletedAt: { $ne: null } }).sort({ deletedAt: -1 }).lean().exec();

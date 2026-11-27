@@ -6,7 +6,7 @@ import { connectToDatabase } from "@/lib/db";
 import { Product } from "@/models/product";
 import { ProductEditor, type EditableProduct } from "../../product-editor";
 
-export const metadata: Metadata = { title: "Edit Product | VD Infotech" };
+export const metadata: Metadata = { title: "Edit Product | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 export default async function EditProductPage({ params }: PageProps<"/dashboard/products/[id]/edit">) {
   const user = await requireUser(); const { id } = await params; if (!Types.ObjectId.isValid(id)) notFound();
   await connectToDatabase();

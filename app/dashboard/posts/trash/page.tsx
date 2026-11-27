@@ -4,7 +4,7 @@ import { connectToDatabase } from "@/lib/db";
 import { Post } from "@/models/post";
 import { TrashRowActions } from "../post-row-actions";
 
-export const metadata: Metadata = { title: "Trash | VD Infotech" };
+export const metadata: Metadata = { title: "Trash | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 
 export default async function TrashPage() {
   const user = await requireUser();

@@ -7,7 +7,7 @@ import { Media } from "@/models/media";
 import { Post } from "@/models/post";
 import { PostEditor, type EditablePost } from "../../post-editor";
 
-export const metadata: Metadata = { title: "Edit Post | VD Infotech" };
+export const metadata: Metadata = { title: "Edit Post | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 
 export default async function EditPostPage({ params }: PageProps<"/dashboard/posts/[id]/edit">) {
   const user = await requireUser();

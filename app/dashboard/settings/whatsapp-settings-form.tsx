@@ -29,7 +29,7 @@ export function WhatsAppSettingsForm({ initialSettings }: { initialSettings: Wha
 
       <label className="editor-field">
         <span>Custom pre-filled message</span>
-        <textarea name="customMessage" rows={5} maxLength={500} defaultValue={values.customMessage} placeholder="Hello VD Infotech, I would like to discuss a project." required={enabled} />
+        <textarea name="customMessage" rows={5} maxLength={500} defaultValue={values.customMessage} placeholder="Hello VD INFOTECH SOLUTIONS PRIVATE LIMITED, I would like to discuss a project." required={enabled} />
         <small>This message will be ready in the visitor&apos;s WhatsApp chat. Maximum 500 characters.</small>
         {state.errors?.customMessage?.map((error) => <p className="editor-error" key={error}>{error}</p>)}
       </label>

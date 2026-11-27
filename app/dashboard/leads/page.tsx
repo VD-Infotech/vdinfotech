@@ -4,7 +4,7 @@ import { requireUser } from "@/lib/auth";
 import { connectToDatabase } from "@/lib/db";
 import { Lead } from "@/models/lead";
 
-export const metadata: Metadata = { title: "Leads | VD Infotech" };
+export const metadata: Metadata = { title: "Leads | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 const PAGE_SIZE = 12;
 const leadStatuses = ["all", "new", "contacted", "qualified", "closed"] as const;
 

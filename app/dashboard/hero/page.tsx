@@ -4,7 +4,7 @@ import { listHeroTemplates, resolveTemplateMedia } from "@/lib/hero-template-sto
 import { HeroSettings } from "@/models/hero-settings";
 import { HeroTemplateLibrary } from "./template-library";
 
-export const metadata: Metadata = { title: "Hero Templates | VD Infotech" };
+export const metadata: Metadata = { title: "Hero Templates | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 
 export default async function HeroPage() {
   const templates = await Promise.all((await listHeroTemplates()).map(resolveTemplateMedia));

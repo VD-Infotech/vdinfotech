@@ -33,7 +33,7 @@ export const defaultReviewSettings: ReviewSettingsData = {
     id: "maria-ahmed",
     name: "Maria Ahmed",
     role: "Product Director, Northstar",
-    quote: "VD Infotech challenged the brief, simplified the experience, and delivered a platform our customers genuinely love.",
+    quote: "VD INFOTECH SOLUTIONS PRIVATE LIMITED challenged the brief, simplified the experience, and delivered a platform our customers genuinely love.",
     detail: "They worked like an extension of our own team—clear, thoughtful, and focused on outcomes from the very first workshop.",
     rating: 5,
     imageId: "",

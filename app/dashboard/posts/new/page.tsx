@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { requireUser } from "@/lib/auth";
 import { PostEditor } from "../post-editor";
 
-export const metadata: Metadata = { title: "New Post | VD Infotech" };
+export const metadata: Metadata = { title: "New Post | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 
 export default async function NewPostPage() {
   await requireUser();

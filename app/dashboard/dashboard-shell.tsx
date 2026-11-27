@@ -38,9 +38,9 @@ export function DashboardShell({ user, children }: { user: AuthenticatedUser; ch
     <main className="dashboard-page">
       <header className="dashboard-header">
         <div className="dashboard-shell dashboard-header-inner">
-          <Link className="brand" href="/" aria-label="VD Infotech home">
+          <Link className="brand" href="/" aria-label="VD INFOTECH SOLUTIONS PRIVATE LIMITED home">
             <span className="brand-mark">VD</span>
-            <span><strong>VD INFOTECH</strong><small>Creator workspace</small></span>
+            <span><strong>VD INFOTECH SOLUTIONS PRIVATE LIMITED</strong><small>Creator workspace</small></span>
           </Link>
           <div className="dashboard-header-actions">
             <Link className="dashboard-view-blog" href="/products" target="_blank">View products ↗</Link>

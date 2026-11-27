@@ -10,7 +10,7 @@ export function WhatsAppButton({ settings }: { settings: WhatsAppSettingsData })
 
   const href = `https://wa.me/91${settings.phoneNumber}?text=${encodeURIComponent(settings.customMessage)}`;
   return (
-    <a className="whatsapp-float" href={href} target="_blank" rel="noreferrer" aria-label="Chat with VD Infotech on WhatsApp" title="Chat with us on WhatsApp">
+    <a className="whatsapp-float" href={href} target="_blank" rel="noreferrer" aria-label="Chat with VD INFOTECH SOLUTIONS PRIVATE LIMITED on WhatsApp" title="Chat with us on WhatsApp">
       <span className="whatsapp-logo" aria-hidden="true" />
     </a>
   );

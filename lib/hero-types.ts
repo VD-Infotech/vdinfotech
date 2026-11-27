@@ -101,7 +101,7 @@ export const defaultHeroSettings: HeroSettingsData = {
     title: "We turn bold ideas into",
     accent: "remarkable software.",
     subtitle: "Ideas. Engineered.",
-    description: "VD Infotech designs and engineers digital experiences that help modern businesses launch faster, work smarter, and grow with confidence.",
+    description: "VD INFOTECH SOLUTIONS PRIVATE LIMITED designs and engineers digital experiences that help modern businesses launch faster, work smarter, and grow with confidence.",
     imageId: "",
     imageUrl: "",
     imageAlt: "Abstract representation of connected digital products",

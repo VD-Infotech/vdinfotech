@@ -12,7 +12,7 @@ export type WhatsAppSettingsData = {
 export const defaultWhatsAppSettings: WhatsAppSettingsData = {
   enabled: false,
   phoneNumber: "",
-  customMessage: "Hello VD Infotech, I would like to discuss a project.",
+  customMessage: "Hello VD INFOTECH SOLUTIONS PRIVATE LIMITED, I would like to discuss a project.",
 };
 
 export async function getWhatsAppSettings(): Promise<WhatsAppSettingsData> {

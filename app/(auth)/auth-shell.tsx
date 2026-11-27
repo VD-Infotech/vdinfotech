@@ -21,14 +21,14 @@ export function AuthShell({
         <div className="auth-message">
           <small>Ideas. Engineered.</small>
           <strong>Build with confidence.</strong>
-          <p>Secure access to your VD Infotech workspace.</p>
+          <p>Secure access to your VD INFOTECH SOLUTIONS PRIVATE LIMITED workspace.</p>
         </div>
       </div>
 
       <section className="auth-panel">
-        <Link className="brand auth-brand" href="/" aria-label="VD Infotech home">
+        <Link className="brand auth-brand" href="/" aria-label="VD INFOTECH SOLUTIONS PRIVATE LIMITED home">
           <span className="brand-mark">VD</span>
-          <span><strong>VD INFOTECH</strong><small>Ideas. Engineered.</small></span>
+          <span><strong>VD INFOTECH SOLUTIONS PRIVATE LIMITED</strong><small>Ideas. Engineered.</small></span>
         </Link>
         <div className="auth-card">
           <p className="eyebrow"><span /> {eyebrow}</p>

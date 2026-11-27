@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { requireUser } from "@/lib/auth";
 
-export const metadata: Metadata = { title: "Profile | VD Infotech" };
+export const metadata: Metadata = { title: "Profile | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 
 export default async function ProfilePage() {
   const user = await requireUser();

@@ -6,7 +6,7 @@ import { postDisplayStatus } from "@/lib/blog";
 import { Post } from "@/models/post";
 import { PostRowActions } from "./post-row-actions";
 
-export const metadata: Metadata = { title: "Manage Posts | VD Infotech" };
+export const metadata: Metadata = { title: "Manage Posts | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 const PAGE_SIZE = 10;
 
 function escapeRegex(value: string) {

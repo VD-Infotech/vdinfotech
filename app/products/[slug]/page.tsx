@@ -10,11 +10,11 @@ import { ProductGallery } from "./product-gallery";
 export const dynamic = "force-dynamic";
 export async function generateMetadata({ params }: PageProps<"/products/[slug]">): Promise<Metadata> {
   const { slug } = await params; const product = await getPublicProductBySlug(slug);
-  if (!product) return { title: "Product Not Found | VD Infotech" };
+  if (!product) return { title: "Product Not Found | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
   const title = product.seoTitle || product.title; const description = product.seoDescription || product.summary;
   const url = `${siteUrl()}/products/${product.slug}`;
   const images = product.cover ? [{ url: `${siteUrl()}/media/${product.cover.id}`, alt: product.cover.altText || product.title }] : [];
-  return { title: `${title} | VD Infotech`, description, alternates: { canonical: url }, openGraph: { type: "website", title, description, url, siteName: "VD Infotech", images }, twitter: { card: "summary_large_image", title, description, images: images.map((image) => image.url) } };
+  return { title: `${title} | VD INFOTECH SOLUTIONS PRIVATE LIMITED`, description, alternates: { canonical: url }, openGraph: { type: "website", title, description, url, siteName: "VD INFOTECH SOLUTIONS PRIVATE LIMITED", images }, twitter: { card: "summary_large_image", title, description, images: images.map((image) => image.url) } };
 }
 
 export default async function ProductDetailPage({ params }: PageProps<"/products/[slug]">) {

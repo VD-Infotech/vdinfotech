@@ -6,7 +6,7 @@ import { productDisplayStatus } from "@/lib/product";
 import { Product } from "@/models/product";
 import { ProductRowActions } from "./product-row-actions";
 
-export const metadata: Metadata = { title: "Manage Products | VD Infotech" };
+export const metadata: Metadata = { title: "Manage Products | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 const PAGE_SIZE = 10;
 function escapeRegex(value: string) { return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 

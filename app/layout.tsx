@@ -12,14 +12,14 @@ const display = Playfair_Display({ variable: "--font-display", subsets: ["latin"
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vdinfotech.com"),
-  title: "VD Infotech | Digital Products, Built with Purpose",
-  description: "VD Infotech designs and engineers high-performing websites, mobile apps, cloud platforms, and digital products for ambitious businesses.",
+  title: "VD INFOTECH SOLUTIONS PRIVATE LIMITED | Digital Products, Built with Purpose",
+  description: "VD INFOTECH SOLUTIONS PRIVATE LIMITED designs and engineers high-performing websites, mobile apps, cloud platforms, and digital products for ambitious businesses.",
   openGraph: {
-    title: "VD Infotech | Ideas. Engineered.",
+    title: "VD INFOTECH SOLUTIONS PRIVATE LIMITED | Ideas. Engineered.",
     description: "Strategy, design, and engineering for digital products that move businesses forward.",
     type: "website",
     locale: "en_US",
-    siteName: "VD Infotech",
+    siteName: "VD INFOTECH SOLUTIONS PRIVATE LIMITED",
   },
 };
 

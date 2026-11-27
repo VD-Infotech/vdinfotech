@@ -7,7 +7,7 @@ import { Post } from "@/models/post";
 import { Product } from "@/models/product";
 import { productDisplayStatus } from "@/lib/product";
 
-export const metadata: Metadata = { title: "Dashboard | VD Infotech" };
+export const metadata: Metadata = { title: "Dashboard | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 
 export default async function DashboardPage() {
   const user = await requireUser();
@@ -30,7 +30,7 @@ export default async function DashboardPage() {
   return (
     <section className="dashboard-content">
       <div className="dashboard-welcome">
-        <div><p className="eyebrow"><span /> Creator overview</p><h1>Good to see you, <em>{firstName}.</em></h1><p>Write, publish, and grow your VD Infotech blog from one place.</p></div>
+        <div><p className="eyebrow"><span /> Creator overview</p><h1>Good to see you, <em>{firstName}.</em></h1><p>Write, publish, and grow your VD INFOTECH SOLUTIONS PRIVATE LIMITED blog from one place.</p></div>
         <Link className="dashboard-primary-action" href="/dashboard/posts/new">Create new post</Link>
       </div>
       <div className="dashboard-stats dashboard-stats-four">

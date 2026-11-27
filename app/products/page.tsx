@@ -6,7 +6,7 @@ import { PRODUCTS_PER_PAGE, publicProductFilter } from "@/lib/product";
 import { findPublishedProducts } from "@/lib/product-data";
 import { Product } from "@/models/product";
 
-export const metadata: Metadata = { title: "Products | VD Infotech", description: "Explore software products and digital experiences designed and engineered by VD Infotech.", alternates: { canonical: "/products" } };
+export const metadata: Metadata = { title: "Products | VD INFOTECH SOLUTIONS PRIVATE LIMITED", description: "Explore software products and digital experiences designed and engineered by VD INFOTECH SOLUTIONS PRIVATE LIMITED.", alternates: { canonical: "/products" } };
 export const dynamic = "force-dynamic";
 function escapeRegex(value: string) { return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 
@@ -28,7 +28,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
   ]);
   const pages = Math.max(1, Math.ceil(total / PRODUCTS_PER_PAGE));
   const href = (updates: Record<string, string>) => `/products?${new URLSearchParams({ ...(q ? { q } : {}), ...(category ? { category } : {}), ...(technology ? { technology } : {}), ...(tag ? { tag } : {}), ...updates })}`;
-  return <main className="products-page"><section className="products-hero"><div className="shell"><p className="eyebrow light"><span /> VD Infotech products</p><h1>Digital products built to <em>perform.</em></h1><p>Explore the platforms, applications, and experiences we have brought from idea to real-world impact.</p></div></section><section className="products-listing shell">
+  return <main className="products-page"><section className="products-hero"><div className="shell"><p className="eyebrow light"><span /> VD INFOTECH SOLUTIONS PRIVATE LIMITED products</p><h1>Digital products built to <em>perform.</em></h1><p>Explore the platforms, applications, and experiences we have brought from idea to real-world impact.</p></div></section><section className="products-listing shell">
     <form className="blog-search"><input type="search" name="q" defaultValue={q} placeholder="Search products" aria-label="Search products" /><button type="submit">Search</button></form>
     <div className="blog-filter-row"><Link className={!category && !technology && !tag ? "is-active" : ""} href={q ? `/products?q=${encodeURIComponent(q)}` : "/products"}>All</Link>{categories.slice(0, 8).map((item) => <Link className={category === item ? "is-active" : ""} href={href({ category: item, technology: "", tag: "", page: "1" })} key={item}>{item}</Link>)}</div>
     {(technology || tag) && <p className="active-filter">Showing {technology ? "technology" : "tag"}: <strong>{technology || `#${tag}`}</strong> <Link href={href({ technology: "", tag: "", page: "1" })}>Clear</Link></p>}

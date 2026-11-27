@@ -7,7 +7,7 @@ import { requireUser } from "@/lib/auth";
 import { connectToDatabase } from "@/lib/db";
 import { Product } from "@/models/product";
 
-export const metadata: Metadata = { title: "Product Preview | VD Infotech", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Product Preview | VD INFOTECH SOLUTIONS PRIVATE LIMITED", robots: { index: false, follow: false } };
 export default async function PreviewProductPage({ params }: PageProps<"/dashboard/products/[id]/preview">) {
   const user = await requireUser(); const { id } = await params; if (!Types.ObjectId.isValid(id)) notFound();
   await connectToDatabase();

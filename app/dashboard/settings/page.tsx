@@ -7,7 +7,7 @@ import { ContactWidgetSettingsForm } from "./contact-widget-settings-form";
 import { ReviewsSettingsForm } from "./reviews-settings-form";
 import { WhatsAppSettingsForm } from "./whatsapp-settings-form";
 
-export const metadata: Metadata = { title: "Website Settings | VD Infotech" };
+export const metadata: Metadata = { title: "Website Settings | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 
 export default async function SettingsPage({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
   const { tab } = await searchParams;

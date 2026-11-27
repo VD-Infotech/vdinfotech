@@ -4,8 +4,8 @@ import { AuthForm } from "../auth-form";
 import { AuthShell } from "../auth-shell";
 
 export const metadata: Metadata = {
-  title: "Create Account | VD Infotech",
-  description: "Create your VD Infotech dashboard account.",
+  title: "Create Account | VD INFOTECH SOLUTIONS PRIVATE LIMITED",
+  description: "Create your VD INFOTECH SOLUTIONS PRIVATE LIMITED dashboard account.",
 };
 
 export default async function SignupPage() {

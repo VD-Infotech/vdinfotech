@@ -93,7 +93,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
       <SubmitButton mode={mode} />
 
       <p className="auth-switch">
-        {isLogin ? "New to VD Infotech?" : "Already have an account?"}{" "}
+        {isLogin ? "New to VD INFOTECH SOLUTIONS PRIVATE LIMITED?" : "Already have an account?"}{" "}
         <Link href={isLogin ? "/signup" : "/login"}>
           {isLogin ? "Create an account" : "Sign in"}
         </Link>

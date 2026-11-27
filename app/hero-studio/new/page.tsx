@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { defaultHeroSettings, emptyHeroCta, type HeroSettingsData } from "@/lib/hero-types";
 import { HeroEditor } from "@/app/dashboard/hero/hero-editor";
 
-export const metadata: Metadata = { title: "Create Hero Template | VD Infotech" };
+export const metadata: Metadata = { title: "Create Hero Template | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 
 const blankSettings: HeroSettingsData = {
   ...defaultHeroSettings,

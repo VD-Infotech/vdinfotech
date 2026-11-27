@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { HeroEditor } from "@/app/dashboard/hero/hero-editor";
 import { readHeroTemplate, resolveTemplateMedia } from "@/lib/hero-template-storage";
 
-export const metadata: Metadata = { title: "Edit Hero Template | VD Infotech" };
+export const metadata: Metadata = { title: "Edit Hero Template | VD INFOTECH SOLUTIONS PRIVATE LIMITED" };
 
 export default async function EditHeroTemplatePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;

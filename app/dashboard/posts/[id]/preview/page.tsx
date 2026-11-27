@@ -8,7 +8,7 @@ import { connectToDatabase } from "@/lib/db";
 import { Media } from "@/models/media";
 import { Post } from "@/models/post";
 
-export const metadata: Metadata = { title: "Post Preview | VD Infotech", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Post Preview | VD INFOTECH SOLUTIONS PRIVATE LIMITED", robots: { index: false, follow: false } };
 
 export default async function PreviewPostPage({ params }: PageProps<"/dashboard/posts/[id]/preview">) {
   const user = await requireUser();
